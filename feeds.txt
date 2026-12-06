@@ -1,0 +1,10 @@
+# Une URL de flux RSS par ligne.
+# Crée des alertes de recherche ciblées et copie leur URL RSS ici.
+# Exemples de requêtes :
+# concours trottinette électrique valeur 300 euros
+# giveaway electric scooter 300 EUR
+# concours PC gamer valeur 1000 euros
+# concours smartphone 300 euros
+#
+# Important : les flux RSS/alertes ne couvrent pas tout le contenu des réseaux.
+# Ajoute uniquement des flux publics auxquels tu as le droit d'accéder.
