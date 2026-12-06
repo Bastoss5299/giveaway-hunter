@@ -9,3 +9,7 @@
 # Important : les flux RSS/alertes ne couvrent pas tout le contenu des réseaux.
 # Ajoute uniquement des flux publics auxquels tu as le droit d'accéder.
 https://www.google.com/alerts/feeds/04393096448653573028/9692529541768560191
+https://www.google.com/alerts/feeds/04393096448653573028/4977582167969748316
+https://www.google.com/alerts/feeds/04393096448653573028/10370606692626192089
+https://www.google.com/alerts/feeds/04393096448653573028/4977582167969747791
+https://www.google.com/alerts/feeds/04393096448653573028/13259692063740012677
