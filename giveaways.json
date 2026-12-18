@@ -1198,5 +1198,25 @@
     "value_status": "Prix non indiqué",
     "detected_at": "2026-12-17T23:49:54.488391+00:00",
     "status": "À estimer"
+  },
+  {
+    "title": "Tirage au sort PlayStation Portal (France)",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.playstation.com/fr-fr/legal/ps-plus-perks-prize-draw-portal&ct=ga&cd=CAIyHGMwNWM2Y2ExYzFmMmE0NzU6Y29tOmZyOkZSOlI&usg=AOvVaw2a_j_z9daNj--q3L7RFlCm",
+    "source": "Google Alert - concours console de jeux",
+    "published": "2026-12-17T21:09:08Z",
+    "estimated_value_eur": null,
+    "value_status": "Prix non indiqué",
+    "detected_at": "2026-12-18T01:21:49.027894+00:00",
+    "status": "À estimer"
+  },
+  {
+    "title": "Tirage au sort DualSense GTA VI (France) - PlayStation",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.playstation.com/fr-fr/legal/ps-plus-perks-prize-draw-controller/&ct=ga&cd=CAIyHGMwNWM2Y2ExYzFmMmE0NzU6Y29tOmZyOkZSOlI&usg=AOvVaw0eqSLQ8-KwnK_88F9Ms5AQ",
+    "source": "Google Alert - concours console de jeux",
+    "published": "2026-12-17T21:07:04Z",
+    "estimated_value_eur": null,
+    "value_status": "Prix non indiqué",
+    "detected_at": "2026-12-18T01:21:49.027934+00:00",
+    "status": "À estimer"
   }
 ]
